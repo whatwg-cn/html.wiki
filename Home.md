@@ -1,5 +1,6 @@
-### 目录
+对[whatwg/html][whatwg/html]的翻译项目在2016年11月27日正式启动，意在提供快速更新的质量可控的HTML标准中文翻译。
 
-* [[参与翻译]]
-* [[翻译指南]]
-* [[构建过程]]
+> 感谢[oott123][oott123]在项目启动之初的大力支持。
+
+[oott123]: https://github.com/oott123
+[whatwg/html]: https://github.com/whatwg/html
